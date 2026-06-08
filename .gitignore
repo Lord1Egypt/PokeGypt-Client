@@ -1,0 +1,14 @@
+# Large binary game data — download from the release instead
+data/things/
+
+# Compiled binaries & runtime DLLs — in the release zip
+*.exe
+*.dll
+PokeGypt_linux64
+
+# Visual Studio build environment
+vc14/
+
+# Runtime-generated files
+*.log
+pokegypt.otml
